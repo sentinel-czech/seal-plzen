@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editory
+.vscode/
+.idea/
+*.swp
+*~
+
+# lokální nastavení a tajnosti
+.env
+.env.*
+.claude/settings.local.json
+
+# závislosti a build (kdyby časem přibyly)
+node_modules/
+dist/
+
+# pracovní soubory
+*.log
+*.bak
+*.tmp
